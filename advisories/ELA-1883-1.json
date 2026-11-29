@@ -158,6 +158,10 @@
         {
             "type": "ADVISORY",
             "url": "https://deb.freexian.com/extended-lts/tracker/CVE-2026-116160"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://deb.freexian.com/extended-lts/tracker/CVE-2026-130666"
         }
     ],
     "related": [
@@ -192,6 +196,7 @@
         "CVE-2026-116155",
         "CVE-2026-116157",
         "CVE-2026-116159",
-        "CVE-2026-116160"
+        "CVE-2026-116160",
+        "CVE-2026-130666"
     ]
 }
