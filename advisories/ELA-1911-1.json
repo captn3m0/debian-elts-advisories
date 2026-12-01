@@ -617,10 +617,6 @@
         },
         {
             "type": "ADVISORY",
-            "url": "https://deb.freexian.com/extended-lts/tracker/CVE-2026-109265"
-        },
-        {
-            "type": "ADVISORY",
             "url": "https://deb.freexian.com/extended-lts/tracker/CVE-2026-109266"
         },
         {
@@ -722,6 +718,10 @@
         {
             "type": "ADVISORY",
             "url": "https://deb.freexian.com/extended-lts/tracker/CVE-2026-116160"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://deb.freexian.com/extended-lts/tracker/CVE-2026-130666"
         }
     ],
     "related": [
@@ -871,7 +871,6 @@
         "CVE-2026-109262",
         "CVE-2026-109263",
         "CVE-2026-109264",
-        "CVE-2026-109265",
         "CVE-2026-109266",
         "CVE-2026-109267",
         "CVE-2026-109268",
@@ -897,6 +896,7 @@
         "CVE-2026-116155",
         "CVE-2026-116157",
         "CVE-2026-116159",
-        "CVE-2026-116160"
+        "CVE-2026-116160",
+        "CVE-2026-130666"
     ]
 }
