@@ -90,6 +90,30 @@
         {
             "type": "ADVISORY",
             "url": "https://deb.freexian.com/extended-lts/tracker/CVE-2025-55188"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://deb.freexian.com/extended-lts/tracker/CVE-2026-138296"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://deb.freexian.com/extended-lts/tracker/CVE-2026-139947"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://deb.freexian.com/extended-lts/tracker/CVE-2026-139948"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://deb.freexian.com/extended-lts/tracker/CVE-2026-139949"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://deb.freexian.com/extended-lts/tracker/CVE-2026-139950"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://deb.freexian.com/extended-lts/tracker/CVE-2026-139951"
         }
     ],
     "related": [
@@ -102,6 +126,12 @@
         "CVE-2025-11001",
         "CVE-2025-11002",
         "CVE-2025-53817",
-        "CVE-2025-55188"
+        "CVE-2025-55188",
+        "CVE-2026-138296",
+        "CVE-2026-139947",
+        "CVE-2026-139948",
+        "CVE-2026-139949",
+        "CVE-2026-139950",
+        "CVE-2026-139951"
     ]
 }
