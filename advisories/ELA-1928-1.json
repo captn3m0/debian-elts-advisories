@@ -138,6 +138,10 @@
         {
             "type": "ADVISORY",
             "url": "https://deb.freexian.com/extended-lts/tracker/CVE-2026-130670"
+        },
+        {
+            "type": "ADVISORY",
+            "url": "https://deb.freexian.com/extended-lts/tracker/CVE-2026-140376"
         }
     ],
     "related": [
@@ -157,6 +161,7 @@
         "CVE-2026-130663",
         "CVE-2026-130664",
         "CVE-2026-130667",
-        "CVE-2026-130670"
+        "CVE-2026-130670",
+        "CVE-2026-140376"
     ]
 }
